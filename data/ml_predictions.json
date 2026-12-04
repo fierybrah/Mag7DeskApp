@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T21:16:00.692284+00:00",
+  "generatedAt": "2026-12-04T10:52:17.570610+00:00",
   "model": {
     "name": "mag7_daily_outlook",
     "version": "0.1.0"
@@ -14,9 +14,9 @@
       "horizonTradingDays": 20,
       "recommendation": "HOLD",
       "probabilities": {
-        "buy": 0.460811,
-        "hold": 0.09409,
-        "sell": 0.4451
+        "buy": 0.460666,
+        "hold": 0.093978,
+        "sell": 0.445356
       },
       "confidence": "Low",
       "dataQuality": "ready"
@@ -27,9 +27,9 @@
       "horizonTradingDays": 20,
       "recommendation": "HOLD",
       "probabilities": {
-        "buy": 0.425393,
-        "hold": 0.1612,
-        "sell": 0.413407
+        "buy": 0.42528,
+        "hold": 0.161038,
+        "sell": 0.413682
       },
       "confidence": "Low",
       "dataQuality": "ready"
@@ -40,9 +40,9 @@
       "horizonTradingDays": 20,
       "recommendation": "HOLD",
       "probabilities": {
-        "buy": 0.415833,
-        "hold": 0.155869,
-        "sell": 0.428298
+        "buy": 0.41577,
+        "hold": 0.155784,
+        "sell": 0.428446
       },
       "confidence": "Low",
       "dataQuality": "ready"
@@ -53,9 +53,9 @@
       "horizonTradingDays": 20,
       "recommendation": "HOLD",
       "probabilities": {
-        "buy": 0.408362,
-        "hold": 0.165942,
-        "sell": 0.425697
+        "buy": 0.408291,
+        "hold": 0.165839,
+        "sell": 0.42587
       },
       "confidence": "Low",
       "dataQuality": "ready"
@@ -66,9 +66,9 @@
       "horizonTradingDays": 20,
       "recommendation": "HOLD",
       "probabilities": {
-        "buy": 0.428072,
-        "hold": 0.152471,
-        "sell": 0.419457
+        "buy": 0.42774,
+        "hold": 0.152018,
+        "sell": 0.420242
       },
       "confidence": "Low",
       "dataQuality": "ready"
@@ -79,9 +79,9 @@
       "horizonTradingDays": 20,
       "recommendation": "HOLD",
       "probabilities": {
-        "buy": 0.404621,
-        "hold": 0.205857,
-        "sell": 0.389522
+        "buy": 0.404519,
+        "hold": 0.205657,
+        "sell": 0.389824
       },
       "confidence": "Low",
       "dataQuality": "ready"
@@ -92,9 +92,9 @@
       "horizonTradingDays": 20,
       "recommendation": "HOLD",
       "probabilities": {
-        "buy": 0.430948,
-        "hold": 0.104402,
-        "sell": 0.46465
+        "buy": 0.430451,
+        "hold": 0.103982,
+        "sell": 0.465567
       },
       "confidence": "Low",
       "dataQuality": "ready"
