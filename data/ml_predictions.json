@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T04:04:34.491308+00:00",
+  "generatedAt": "2026-12-30T02:20:34.359567+00:00",
   "model": {
     "name": "mag7_daily_outlook",
     "version": "0.1.0"
@@ -10,91 +10,91 @@
   "predictions": [
     {
       "symbol": "NVDA",
-      "asOf": "2026-12-28",
+      "asOf": "2026-12-29",
       "horizonTradingDays": 20,
       "recommendation": "HOLD",
       "probabilities": {
-        "buy": 0.528425,
-        "hold": 0.038213,
-        "sell": 0.433362
+        "buy": 0.533795,
+        "hold": 0.038058,
+        "sell": 0.428148
       },
       "confidence": "Low",
       "dataQuality": "ready"
     },
     {
       "symbol": "AAPL",
-      "asOf": "2026-12-28",
+      "asOf": "2026-12-29",
       "horizonTradingDays": 20,
       "recommendation": "HOLD",
       "probabilities": {
-        "buy": 0.446473,
-        "hold": 0.114144,
-        "sell": 0.439383
+        "buy": 0.446702,
+        "hold": 0.115586,
+        "sell": 0.437712
       },
       "confidence": "Low",
       "dataQuality": "ready"
     },
     {
       "symbol": "AMZN",
-      "asOf": "2026-12-28",
+      "asOf": "2026-12-29",
       "horizonTradingDays": 20,
       "recommendation": "HOLD",
       "probabilities": {
-        "buy": 0.417106,
-        "hold": 0.113122,
-        "sell": 0.469772
+        "buy": 0.41658,
+        "hold": 0.116133,
+        "sell": 0.467287
       },
       "confidence": "Low",
       "dataQuality": "ready"
     },
     {
       "symbol": "GOOGL",
-      "asOf": "2026-12-28",
+      "asOf": "2026-12-29",
       "horizonTradingDays": 20,
       "recommendation": "HOLD",
       "probabilities": {
-        "buy": 0.419862,
-        "hold": 0.141991,
-        "sell": 0.438147
+        "buy": 0.428251,
+        "hold": 0.126702,
+        "sell": 0.445046
       },
       "confidence": "Low",
       "dataQuality": "ready"
     },
     {
       "symbol": "META",
-      "asOf": "2026-12-28",
+      "asOf": "2026-12-29",
       "horizonTradingDays": 20,
       "recommendation": "HOLD",
       "probabilities": {
-        "buy": 0.426924,
-        "hold": 0.106347,
-        "sell": 0.466729
+        "buy": 0.430746,
+        "hold": 0.107889,
+        "sell": 0.461365
       },
       "confidence": "Low",
       "dataQuality": "ready"
     },
     {
       "symbol": "MSFT",
-      "asOf": "2026-12-28",
+      "asOf": "2026-12-29",
       "horizonTradingDays": 20,
       "recommendation": "HOLD",
       "probabilities": {
-        "buy": 0.420645,
-        "hold": 0.185928,
-        "sell": 0.393427
+        "buy": 0.420518,
+        "hold": 0.184835,
+        "sell": 0.394647
       },
       "confidence": "Low",
       "dataQuality": "ready"
     },
     {
       "symbol": "TSLA",
-      "asOf": "2026-12-28",
+      "asOf": "2026-12-29",
       "horizonTradingDays": 20,
       "recommendation": "HOLD",
       "probabilities": {
-        "buy": 0.440686,
-        "hold": 0.046656,
-        "sell": 0.512658
+        "buy": 0.442867,
+        "hold": 0.049505,
+        "sell": 0.507629
       },
       "confidence": "Low",
       "dataQuality": "ready"
